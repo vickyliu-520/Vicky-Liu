@@ -9,7 +9,7 @@
 <br>
 
 ## Currently Working On
-#### Music Player: a web that lets you import your music vinyl style!
+#### S'more Up: a web that let's you connect and stay in touch with friends irl :)
 #### Personal Portolfio: learning tailwind.css and node.js features!
 <br>
 
